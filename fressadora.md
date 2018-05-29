@@ -73,7 +73,25 @@
 
 ### Mecanitzar arxiu
 
-7. Insertar USB amb l'arxiu per mecanitzar
+- A. insertar USB amb l'arxiu per mecanitzar
+
+![usb](https://github.com/escolamassana/manuals/blob/master/wiki/meca_1.jpg)
+
+- B. accedir a la memòria pulsant F4
+
+![open](https://github.com/escolamassana/manuals/blob/master/wiki/meca_2.jpg)
+
+- C. escollir memòria interna o USB
+
+![memo](https://github.com/escolamassana/manuals/blob/master/wiki/meca_3.jpg)
+
+- D. escollir l'arxiu a mencanitzar (pulsar F3 per anar canviant d'arxiu) i pulsar Open (botó verd)
+
+![file](https://github.com/escolamassana/manuals/blob/master/wiki/meca_4.jpg)
+
+- E. pulsar RUN (botó groc)
+
+![run](https://github.com/escolamassana/manuals/blob/master/wiki/meca_5.jpg) 
 
 
 
