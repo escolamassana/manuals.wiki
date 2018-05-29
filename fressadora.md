@@ -55,11 +55,12 @@
 ### Definir origen màquina-material (x0, y0, z0)
 
 7. Definir origen
--A. posicionar amb el mando de control, fent us de les fletxes, al origen de la nostre peça
+
+- A. posicionar amb el mando de control, fent us de les fletxes, al origen de la nostre peça
 
 ![origen](https://github.com/escolamassana/manuals/blob/master/wiki/origen.jpg)
 
--B. fixar l'orígen al mando de control amb el botó XY->0
+- B. fixar l'orígen al mando de control amb el botó XY->0
 
 ![fixat](https://github.com/escolamassana/manuals/blob/master/wiki/origenFixat.jpg)
 
