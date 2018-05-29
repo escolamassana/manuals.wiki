@@ -73,7 +73,7 @@
 
 ### Mecanitzar arxiu
 
-- A. insertar USB amb l'arxiu per mecanitzar
+- A. insertar USB amb l'[arxiu](https://github.com/escolamassana/manuals/wiki/Arxiu) per mecanitzar
 
 ![usb](https://github.com/escolamassana/manuals/blob/master/wiki/meca_1.jpg)
 
