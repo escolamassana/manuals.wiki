@@ -11,10 +11,16 @@
 
 ![powerON](https://github.com/escolamassana/manuals/blob/master/wiki/1_encendre.jpg)
 
-3. Un cop encesa fer el Homing (0,0,0) 
-- 
+2. Un cop encesa la màquina fer el Homing (0,0,0) 
+- A. la màquina demana si es vol fer el homing, aceptar 
 
-2. Arrencar la refrigeració (spindle)
+![homing](https://github.com/escolamassana/manuals/blob/master/wiki/3_homing.jpg)
+
+- B. fer el homing manual 
+
+![manualHoming](https://github.com/escolamassana/manuals/blob/master/wiki/3_homing2.jpg)
+
+3. Arrencar la refrigeració (spindle)
 - Interruptor negre al mecanisme de refrigeració de darrera la fresadora
 
 ![chillerON](https://github.com/escolamassana/manuals/blob/master/wiki/2_refrigeració.jpg)
