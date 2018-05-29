@@ -69,5 +69,7 @@
 ![sensor](https://github.com/escolamassana/manuals/blob/master/wiki/Z0.jpg)
 ![sensing](https://github.com/escolamassana/manuals/blob/master/wiki/z.jpg)
 
-- D. 
+- D. pulsar el botó C.A.D. del mando de control per fixar la altura de la Z automàticament
+
+![z](https://github.com/escolamassana/manuals/blob/master/wiki/zzz.jpg)
 
