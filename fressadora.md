@@ -85,7 +85,7 @@
 
 ![memo](https://github.com/escolamassana/manuals/blob/master/wiki/meca_3.jpg)
 
-- D. escollir l'arxiu a mencanitzar (pulsar F3 per anar canviant d'arxiu) i pulsar Open (botó verd)
+- D. escollir l'arxiu a mencanitzar (pulsar F3 per anar canviant d'arxiu) i pulsar Ok (botó verd)
 
 ![file](https://github.com/escolamassana/manuals/blob/master/wiki/meca_4.jpg)
 
