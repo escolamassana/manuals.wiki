@@ -5,10 +5,9 @@ en funció del tipus de mecanitzat processarem l'arxiu de diverses maneres
 * gravat
 * fressat 3d
 
-software
-**VCarve** 
-usuari: percamlaser OEM - 245
-password: MM2RM4-GFEZYB-TJRVEW-4S56IW-AEEHE7-7UQN3J-IMVP5S-UR7JBJ-M786JK-SY8BPA
+software **VCarve** 
+* usuari: percamlaser OEM - 245
+* password: MM2RM4-GFEZYB-TJRVEW-4S56IW-AEEHE7-7UQN3J-IMVP5S-UR7JBJ-M786JK-SY8BPA
 
 ### Fressat
 
@@ -27,6 +26,23 @@ password: MM2RM4-GFEZYB-TJRVEW-4S56IW-AEEHE7-7UQN3J-IMVP5S-UR7JBJ-M786JK-SY8BPA
 ![stock](https://github.com/escolamassana/manuals/blob/master/wiki/ss_1.jpg)
 
 4. Importar arxiu
+- A. archivo/Importar/Componentes i Modelo 3d (.stl, .3dm, .skp, .3ds, .obj, .dxf)
+
+![import](https://github.com/escolamassana/manuals/blob/master/wiki/S_3.PNG)
+
+5. Orientar el model amb el material
+- A. posicionar el model amb el bloc de material digital (stock) 
+- B. definir el tamany del model i centrar model i material
+- C. definir posición del pla 0 del model
+
+![orient](https://github.com/escolamassana/manuals/blob/master/wiki/S_4.PNG)
+
+6. Definir els mecanitzats
+
+![mecaniza](https://github.com/escolamassana/manuals/blob/master/wiki/S_6.PNG)
+
+
+
 
 
 
