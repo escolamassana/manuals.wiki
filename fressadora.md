@@ -34,5 +34,8 @@
 ### Preparar el material a fressar
 
 5. Fixar el material a la bancada 
-- A. amb les 
-- B. amb un mártir 
+- A. amb les pinces de guía ajustant bé les altures
+
+
+
+- B. amb un mártir, recomanat si s'ha de tallar peces (amb cargols o altres mecanismes de fixació que no interfereixin amb els moviments del pont)
