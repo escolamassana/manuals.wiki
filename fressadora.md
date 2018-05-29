@@ -52,4 +52,6 @@
 
 - B. amb un mártir, recomanat si s'ha de tallar peces (amb cargols o altres mecanismes de fixació que no interfereixin amb els moviments del pont)
 
-6. 
+### Definir origen màquina-material (x0, y0, z0)
+
+7. Posicionar amb el mando de control, fent us de les fletxes, al origen de la nostre peça
