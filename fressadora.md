@@ -30,12 +30,26 @@
 
 ![moviments](https://github.com/escolamassana/manuals/blob/master/wiki/moviments.jpg)
 
+5. Fixar la fressa escollida
+- A. en funció de la fressa cambiar el "collet" (ER20)
+
+![collet](https://github.com/escolamassana/manuals/blob/master/wiki/collet.jpg)
+
+- B. colocar la fressa al "collet" amb compte de que no caigui (es pot despuntar)
+
+![fix1](https://github.com/escolamassana/manuals/blob/master/wiki/fixació_2.jpg)
+
+- C. apretar amb les claus fixes (27 / 30) lleugerament, no apretar molt fort
+
+![fix2](https://github.com/escolamassana/manuals/blob/master/wiki/fixació_1.jpg)
 
 ### Preparar el material a fressar
 
-5. Fixar el material a la bancada 
+6. Fixar el material a la bancada 
 - A. amb les mordasses de guía ajustant bé les altures
 
 ![mordasses](https://github.com/escolamassana/manuals/blob/master/wiki/mordassa.jpg)
 
 - B. amb un mártir, recomanat si s'ha de tallar peces (amb cargols o altres mecanismes de fixació que no interfereixin amb els moviments del pont)
+
+6. 
