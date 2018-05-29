@@ -56,11 +56,18 @@
 
 7. Definir origen
 
-- A. posicionar amb el mando de control, fent us de les fletxes, al origen de la nostre peça
+- A. posicionar X i Y amb el mando de control, fent us de les fletxes, al origen de la nostre peça
 
 ![origen](https://github.com/escolamassana/manuals/blob/master/wiki/origen.jpg)
 
-- B. fixar l'orígen al mando de control amb el botó XY->0
+- B. fixar l'orígen de X i de Y al mando de control amb el botó XY->0
 
 ![fixat](https://github.com/escolamassana/manuals/blob/master/wiki/origenFixat.jpg)
+
+- C. per posicionar l'origen de la Z (altura) posicionar el sensor sobre el nostre material.
+
+![sensor](https://github.com/escolamassana/manuals/blob/master/wiki/Z0.jpg)
+![sensing](https://github.com/escolamassana/manuals/blob/master/wiki/z.jpg)
+
+- D. 
 
