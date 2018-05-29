@@ -89,7 +89,7 @@
 
 ![file](https://github.com/escolamassana/manuals/blob/master/wiki/meca_4.jpg)
 
-- E. pulsar RUN (botó groc)
+- E. al visor principal s'ha de veure el nom de l'arxiu, revisar tot i pulsar RUN (botó groc)
 
 ![run](https://github.com/escolamassana/manuals/blob/master/wiki/meca_5.jpg) 
 
