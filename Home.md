@@ -2,7 +2,7 @@
 
 làser
 
-fressadora (cnc)
+[fressadora](https://github.com/escolamassana/manuals/wiki/fressadora)
 
 talladora
 
