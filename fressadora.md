@@ -4,8 +4,6 @@
 
 ### Preparació de la màquina
 
-
-
 1. Arrencar la fressadora (power on)
 - girar el mando rodó vermell (imatge) fins que es desbloquegi i s'alci una mica
 
@@ -72,4 +70,10 @@
 - D. pulsar el botó C.A.D. del mando de control per fixar la altura de la Z automàticament
 
 ![z](https://github.com/escolamassana/manuals/blob/master/wiki/zzz.jpg)
+
+### Mecanitzar arxiu
+
+7. Insertar USB amb l'arxiu per mecanitzar
+
+
 
