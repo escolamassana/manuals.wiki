@@ -29,3 +29,10 @@
 - Usar les fletxes verticals i horitzontals per moure el pont
 
 ![moviments](https://github.com/escolamassana/manuals/blob/master/wiki/moviments.jpg)
+
+
+### Preparar el material a fressar
+
+5. Fixar el material a la bancada 
+- A. amb les 
+- B. amb un mártir 
