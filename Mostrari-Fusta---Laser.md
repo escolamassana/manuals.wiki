@@ -10,7 +10,7 @@
 | tall          |  90          |   30         |
 | tall òptim    |  80          |   40         |
 
-![alt text](https://github.com/escolamassana/manuals/blob/master/wiki/mostrari%20laser/mostrari_laser-dm_4mm.jpeg  "mostres dm 4mm")
-![alt text](https://github.com/escolamassana/manuals/blob/master/wiki/mostrari%20laser/mostrari_laser-dm_4mm_2.jpeg  "mostres dm 4mm")
+![alt text](https://github.com/escolamassana/manuals/blob/master/wiki/mostrari%20laser/mostrari_laser-dm_4mm.jpg  "mostres dm 4mm")
+![alt text](https://github.com/escolamassana/manuals/blob/master/wiki/mostrari%20laser/mostrari_laser-dm_4mm_2.jpg  "mostres dm 4mm")
 
 
