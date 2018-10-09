@@ -2,5 +2,5 @@
 
 Metacrilat
 
-Paper
+[Paper](https://github.com/escolamassana/manuals/wiki/Mostrari-Paper---Laser)
 
