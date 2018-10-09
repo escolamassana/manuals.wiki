@@ -1,6 +1,6 @@
 ## Paper
 
-###Paper 80gr
+### Paper 80gr
 
 | Pot. Máxima   | Pot. Mínima   | Vel.  | Resultat |
 | ------------- |:-------------:| -----:| --------:|
