@@ -1,6 +1,6 @@
 ### Fullola
 
-| Gruix         | Potencia      | Velocitat   |
+| Gruix         | Potència      | Velocitat   |
 | ------------- |:-------------:| -----------:|
 | col 3 is      | right-aligned | 10          |
 | col 2 is      | centered      | 20          |
