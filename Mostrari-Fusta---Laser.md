@@ -15,6 +15,9 @@
 
 
 
+
+
+
 ## Fullola
 
 ### 3mm
@@ -29,3 +32,11 @@
 
 ![alt text](https://github.com/escolamassana/manuals/blob/master/wiki/mostrari%20laser/mostrari_laser-fullola_3mm.JPG
 "mostres fullola 3mm")
+
+## FUSTA DM 5mm
+
+
+|*               | gravat superf  |  gravat    | quasi tall | quasi tall |    tall    |   tall òptim    |
+|----------------|----------------|------------|------------|------------|------------|-----------------|
+|Potència        |          10    |    20      |     30     |     40     |     50     |        65       |
+|Velocitat       |          200   |    150     |     100    |     80     |     60     |        40       |
