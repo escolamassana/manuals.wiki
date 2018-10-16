@@ -10,6 +10,7 @@ La majoria de materials hauran de ser aportats per part de l'alumnat. Consta d'u
 ## MANUALS DE LES MÁQUINES
 
 làser
+  * [mostrari materials laser](https://github.com/escolamassana/manuals/wiki/Mostrari-Materials---Laser)
 
 [fressadora](https://github.com/escolamassana/manuals/wiki/fressadora)
 
