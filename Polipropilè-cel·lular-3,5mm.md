@@ -1,3 +1,4 @@
+
       *      |   Potència   |  Velocitat |  Passades
 ------------ |--------------|-------------
 Gravat superficial|30|100|1
