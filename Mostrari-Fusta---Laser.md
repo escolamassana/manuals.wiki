@@ -3,8 +3,8 @@
 ### 4mm
 | *   | Potència      | Velocitat   |
 |:-------------:|:-------------:| -----------:|
-| gravat superf |  10          |   200        |
-| gravat        |  20          |   200        |
+| gravat superf |  10          |   100        |
+| gravat        |  20          |   150        |
 | quasi tall    |  50          |   100        |
 | quasi tall    |  75          |   70         |
 | tall          |  90          |   30         |
