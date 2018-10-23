@@ -10,5 +10,5 @@ Tall òptim | 40 | 100 | 3
 
 
 
-![Mostrari Polipropilè](wiki/photo_2018-10-18_18-40-27.jpg)
+![Mostrari Polipropilè](https://raw.githubusercontent.com/escolamassana/manuals/master/wiki/pol.cel..jpg)
 
