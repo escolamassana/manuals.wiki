@@ -1,6 +1,6 @@
 [Fusta](https://github.com/escolamassana/manuals/wiki/Mostrari-Fusta---Laser)
 
-Metacrilat
+[ Metacrilat](https://github.com/escolamassana/manuals/wiki/Mostrari-Metacrilat-Laser)
 
 [Paper](https://github.com/escolamassana/manuals/wiki/Mostrari-Paper---Laser)
 
