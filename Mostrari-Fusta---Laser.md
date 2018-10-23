@@ -45,3 +45,5 @@
 |Velocitat       |          200   |    150     |     100    |     80     |     60     |        40       |
 
 ![alt text](https://github.com/escolamassana/manuals/blob/master/wiki/mostrari%20laser/G-PAR%C3%81METROS%20-%20MD%202.5%20mm..jpg?raw=true)
+
+![alt text](https://github.com/escolamassana/manuals/blob/master/wiki/mostrari%20laser/G-PAR%C3%81METROS%20-%20MD%204%20mm..jpg?raw=true)
