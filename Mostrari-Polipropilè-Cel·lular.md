@@ -1,6 +1,6 @@
 **3,5mm**
 
-hola      |   Potència  |   Velocitat  |    Repeticions  
+Funció      |   Potència  |   Velocitat  |    Repeticions  
 ----------|-------------|--------------|---------------
 Gravat superficial | 30 | 100 | 1 
 Gravat | 30 | 100 | 2 
