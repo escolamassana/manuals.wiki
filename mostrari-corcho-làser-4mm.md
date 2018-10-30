@@ -10,6 +10,7 @@
 | tall          |  50          |   80         |
 | tall òptim    |  60          |   40         |
 
-https://github.com/escolamassana/manuals/wiki/mostrari-corcho-l%C3%A0ser-4mm
+![alt text](https://github.com/escolamassana/manuals/wiki/mostrari-corcho-l%C3%A0ser-4mm.jpg "hhjjk")
+
 
 
