@@ -4,4 +4,4 @@
 
 [Paper](https://github.com/escolamassana/manuals/wiki/Mostrari-Paper---Laser)
 
-[Cartró](https://github.com/escolamassana/manuals/wiki/Mostrari-Cartro---Laser)
+[Cartró](https://github.com/escolamassana/manuals/wiki/Mostrari-Cartró---Laser)
