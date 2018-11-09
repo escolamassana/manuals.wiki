@@ -11,6 +11,7 @@ La majoria de materials hauran de ser aportats per part de l'alumnat. Consta d'u
 
 làser
   * [mostrari materials laser](https://github.com/escolamassana/manuals/wiki/Mostrari-Materials---Laser)
+  * [neteja màquina làser](https://github.com/escolamassana/manuals/wiki/L%C3%A0ser-Neteja-i-Manteniment)
 
 [fressadora](https://github.com/escolamassana/manuals/wiki/fressadora)
 
