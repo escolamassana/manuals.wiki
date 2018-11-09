@@ -1,14 +1,15 @@
-Taller de fed. Màquina de tall làser. Protocols de neteja i manteniment.
+Màquina de tall làser. Protocols de neteja i manteniment.
 
-## Neteja de la màquina làser.
-**Freqüència: sovint (segons ús)**.
+# Neteja de la màquina làser.
+****Freqüència: sovint (segons ús)**.**
 
-Elements a revisar i/o netejar: 
-* Safata i travessers metàl·lics
-* Filtre
-* Miralls i lent
+**Elements a revisar i/o netejar: **
+*** Safata i travessers metàl·lics**
+*** Filtre**
+*** Miralls i lent**
 
-# Safata i travessers metàl·lics.
+## Safata i travessers metàl·lics.
+
 L’objectiu és treure el greix acumulat en el cos intern de la màquina, per acumulació de fum.
 
 Materials necessaris: KH7, rotllo de paper o draps de microfibra. Una galleda amb una mica d’aigua. (com a alternativa al KH7 es pot fer servir acetona)
@@ -33,7 +34,8 @@ Materials necessaris: KH7, rotllo de paper o draps de microfibra. Una galleda am
 
 6. Eixugar-les si cal abans de re col·locar-les.
 
-# Filtre.
+## Filtre.
+
 Netejar només en cas que les fibres tèxtils encara estiguin en bones condicions. 
 Al tercer ús (aprox.) cal posar un recanvi nou.
 ![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_11.jpeg)
@@ -46,7 +48,8 @@ Materials necessaris: Karcher d’aigua a pressió (taller de serigrafia)
 4.Després s’ha de deixar eixugar el filtre abans de tornar-ho a posar.
 5.El recanvi net es deixa a l’armari d’instal·lacions.
 
-# Miralls i Lent.
+## Miralls i Lent.
+
 Quan la lent i els miralls estan bruts (es veuran taques fosques a sobre de les superfícies) el tall no s'executa de forma apropiada. Cal netejar amb precaució, són delicats.
 
 Materials necessaris: acetona pura, bastonets de les orelles i paper per netejar òptiques.
