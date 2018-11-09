@@ -51,14 +51,18 @@ Quan la lent i els miralls estan bruts (es veuran taques fosques a sobre de les 
 
 Materials necessaris: acetona pura, bastonets de les orelles i paper per netejar òptiques.
 
+Esquema de localització de miralls:
+
 ![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_01.jpg)
 
 1. Obrir els compartiments (quan cal) per accedir als miralls.
+
 ![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_03.jpeg)
 ![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_05.jpeg)
 ![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_02.jpeg)
 
 2. Treure el capçal (no cal desconnectar res)
+
 ![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_07.jpeg)
 ![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_10.jpg)
 
