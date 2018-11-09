@@ -33,4 +33,18 @@ Materials necessaris: KH7, rotllo de paper o draps de microfibra. Una galleda am
 
 6. Eixugar-les si cal abans de re col·locar-les.
 
+# Filtre.
+Netejar només en cas que les fibres tèxtils encara estiguin en bones condicions. 
+Al tercer ús (aprox.) cal posar un recanvi nou.
+![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_11.jpeg)
+
+Materials necessaris: Karcher d’aigua a pressió (taller de serigrafia)
+
+1.Retirar el filtre de la caixa.
+2.Cal fer la neteja amb aigua a pressió, per el qual s’ha d’anar al taller de serigrafia (a l’espai destinat per rentar les pantalles de serigrafia amb desaigüe a terra). Allà hi ha una màquina Karcher d’aigua a pressió.
+3.Cal posar KH7 al teixit i deixar en remull abans de començar amb l’aigua a pressió.
+4.Després s’ha de deixar eixugar el filtre abans de tornar-ho a posar.
+5.El recanvi net es deixa a l’armari d’instal·lacions.
+
+
 
