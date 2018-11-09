@@ -19,6 +19,7 @@ Materials necessaris: KH7, rotllo de paper o draps de microfibra. Una galleda am
 4. Aspirar els restes de talls de la safata i del compartiment inferior.
 5. Netejar amb drap/paper i el líquid desengreixant (però sense excés d’aigua) tant la safata com les peces travesseres. 
 6. Eixugar-les si cal abans de re col·locar-les.
+![](         manuals/wiki/neteja-laser_06.jpeg       )
 
 
 
