@@ -46,5 +46,24 @@ Materials necessaris: Karcher d’aigua a pressió (taller de serigrafia)
 4.Després s’ha de deixar eixugar el filtre abans de tornar-ho a posar.
 5.El recanvi net es deixa a l’armari d’instal·lacions.
 
+# Miralls i Lent.
+Quan la lent i els miralls estan bruts (es veuran taques fosques a sobre de les superfícies) el tall no s'executa de forma apropiada. Cal netejar amb precaució, són delicats.
+
+Materials necessaris: acetona pura, bastonets de les orelles i paper per netejar òptiques.
+
+![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_01.jpg)
+
+1. Obrir els compartiments (quan cal) per accedir als miralls.
+![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_03.jpeg)
+![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_05.jpeg)
+![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_02.jpeg)
+
+2. Treure el capçal (no cal desconnectar res)
+![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_07.jpeg)
+![](https://github.com/escolamassana/manuals/blob/master/wiki/neteja-laser_10.jpg)
+
+3. Passar acetona fins que no es vegi taques fosques al mirall/lent, amb moviments circulars des del centre fins als extrems.
+
+
 
 
