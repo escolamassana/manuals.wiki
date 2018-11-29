@@ -1,4 +1,6 @@
-[Fusta](https://github.com/escolamassana/manuals/wiki/Mostrari-Fusta---Laser)
+FUSTA
+ * [DM](https://github.com/escolamassana/manuals/wiki/Mostrari-Fusta---Laser)
+ * [Contraxapat]
 
 [Metacrilat](https://github.com/escolamassana/manuals/wiki/Mostrari-Metacrilat-Laser)
 
