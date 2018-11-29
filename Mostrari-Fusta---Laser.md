@@ -1,14 +1,14 @@
 ## Fusta DM
 
 ### 4mm
-| *   | Potència      | Velocitat   |
+| *   | Potència Max    |  Potència Min | Velocitat   |
 |:-------------:|:-------------:| -----------:|
-| gravat superf |  10          |   100        |
-| gravat        |  20          |   150        |
-| quasi tall    |  50          |   100        |
-| quasi tall    |  75          |   70         |
-| tall          |  90          |   30         |
-| tall òptim    |  80          |   40         |
+| gravat superf |  10          | ?  |   100        |
+| gravat        |  20          | ?  |   150        |
+| quasi tall    |  50          |  ?  |   100        |
+| quasi tall    |  75          |  ?  |   70         |
+| tall          |  90          |  ?  |   30         |
+| tall òptim    |  80          |  ?  |   40         |
 
 ![alt text](https://github.com/escolamassana/manuals/blob/master/wiki/mostrari%20laser/mostrari_laser-dm_4mm.jpg  "mostres dm 4mm")
 
