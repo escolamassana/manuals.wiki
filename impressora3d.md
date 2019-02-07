@@ -14,7 +14,7 @@ Als pc's del taller podeu fer servir el software d'**slicing** Cura, però hi ha
 
 A l'hora de dissenyar-lo i "col.locar-lo" a l'àrea virtual s'han de tenir en compte les limitacions de la tecnologia FDM. És molt útil., per aquestes tasques, el plugin de blender "3d printing tools", lliure i fàcil d'instal.lar.
 
-El resultat serà un arxiu en format gcode (instruccions en format text) que desat en una tarjeta sd, l'impressora podrà anar llegint i executant (moure's, escalfar, etc).
+El resultat serà un arxiu en format **gcode** (instruccions en format text) que desat en una tarjeta sd, l'impressora podrà anar llegint i executant (moure's, escalfar, etc).
 
 
 ## DELTA
