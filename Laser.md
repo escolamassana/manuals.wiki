@@ -4,4 +4,4 @@ _instruccions wip_
 
 [Neteja màquina - laser](https://github.com/escolamassana/manuals/wiki/L%C3%A0ser-Neteja-i-Manteniment)
 
-[tampons - laser]
+[tampons - laser]()
